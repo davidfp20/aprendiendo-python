@@ -17,4 +17,21 @@ print(4*3.75 -1)
 tax = 12.5 / 100
 price = 100.50
 print(price * tax)
-print(round(_, 2))
+
+a = 'spam eggs'
+print(a)
+
+b = "paris rabbit got your back :)! Yay!"
+print(b)
+
+c = '1975'
+print(c)
+
+s = 'First line.\nSecond line.'
+print(s)
+
+word = 'Python'
+print(word[-6])
+
+word = 'Python'
+print(word[4:])
