@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Secretos: nunca se suben
+.env
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
